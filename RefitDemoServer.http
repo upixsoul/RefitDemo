@@ -1,0 +1,6 @@
+@RefitDemo_HostAddress = http://localhost:5003
+
+GET {{RefitDemo_HostAddress}}/WeatherController/
+Accept: application/json
+
+###
